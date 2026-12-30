@@ -8,11 +8,15 @@
 
 ## 一分钟看懂 IslandNotes
 
-跟着动画给旅行网站换张封面，从列待办到对比两版截图。点击封面播放，含中文旁白和字幕。画面为操作示意。
+跟着动画给旅行网站换张封面，从列待办到对比两版截图。两个版本都配有中文字幕，画面为操作示意。
+
+**在线播放**　[中文旁白](https://cdn.jsdelivr.net/gh/wqtnaruto/IslandNotes@6ed91df9cbf2266ac4f1732554d88c754c552383/Design/IslandNotes.mp4) · [日语旁白](https://cdn.jsdelivr.net/gh/wqtnaruto/IslandNotes@822612b990dfde92a32f4376b5b5e11174e14a47/Design/IslandNotes-ja.mp4)
 
 [![播放 IslandNotes 一分钟功能演示，中文旁白和字幕](Design/IslandNotes.webp)](https://cdn.jsdelivr.net/gh/wqtnaruto/IslandNotes@6ed91df9cbf2266ac4f1732554d88c754c552383/Design/IslandNotes.mp4)
 
-[下载视频](https://github.com/wqtnaruto/IslandNotes/raw/refs/heads/main/Design/IslandNotes.mp4) · 00:04 笔记 · 00:13 待办 · 00:19 Codex · 00:30 文件架 · 00:37 截图 · 00:47 专注
+**下载视频**　[中文版](https://github.com/wqtnaruto/IslandNotes/raw/refs/heads/main/Design/IslandNotes.mp4) · [日语版（中文字幕）](https://github.com/wqtnaruto/IslandNotes/raw/refs/heads/main/Design/IslandNotes-ja.mp4)
+
+00:04 笔记 · 00:13 待办 · 00:19 Codex · 00:30 文件架 · 00:37 截图 · 00:47 专注
 
 ## 快速开始
 
