@@ -10,9 +10,9 @@
 
 跟着动画给旅行网站换张封面，从列待办到对比两版截图。两个版本都配有中文字幕，画面为操作示意。
 
-**在线播放**　[中文旁白](https://cdn.jsdelivr.net/gh/wqtnaruto/IslandNotes@0fddef3a4434548faa439dd511fa51ace1090610/Design/IslandNotes.mp4) · [日语旁白](https://cdn.jsdelivr.net/gh/wqtnaruto/IslandNotes@0fddef3a4434548faa439dd511fa51ace1090610/Design/IslandNotes-ja.mp4)
+**在线播放**　[中文旁白](https://cdn.jsdelivr.net/gh/wqtnaruto/IslandNotes@d327d356ff4b0d336d998553e29849a53ba61876/Design/IslandNotes.mp4) · [日语旁白](https://cdn.jsdelivr.net/gh/wqtnaruto/IslandNotes@d327d356ff4b0d336d998553e29849a53ba61876/Design/IslandNotes-ja.mp4)
 
-[![播放 IslandNotes 一分钟功能演示，中文旁白和字幕](Design/IslandNotes.webp)](https://cdn.jsdelivr.net/gh/wqtnaruto/IslandNotes@0fddef3a4434548faa439dd511fa51ace1090610/Design/IslandNotes.mp4)
+[![播放 IslandNotes 一分钟功能演示，中文旁白和字幕](Design/IslandNotes.webp)](https://cdn.jsdelivr.net/gh/wqtnaruto/IslandNotes@d327d356ff4b0d336d998553e29849a53ba61876/Design/IslandNotes.mp4)
 
 **下载视频**　[中文版](https://github.com/wqtnaruto/IslandNotes/raw/refs/heads/main/Design/IslandNotes.mp4) · [日语版（中文字幕）](https://github.com/wqtnaruto/IslandNotes/raw/refs/heads/main/Design/IslandNotes-ja.mp4)
 
